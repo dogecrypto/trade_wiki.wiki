@@ -1,5 +1,5 @@
 **Basics**
-- [Home](./wiki/)
+- [Home](./)
 - [Ethereum Whitepaper](https://github.com/ethereum/wiki/wiki/White-Paper)
 - [Ethereum Introduction](https://github.com/ethereum/wiki/wiki/Ethereum-introduction)
 - [Uses: DAOs and dapps](https://github.com/ethereum/wiki/wiki/Decentralized-apps-(dapps))
