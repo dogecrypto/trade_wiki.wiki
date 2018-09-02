@@ -7,4 +7,7 @@
 
 - [Technical](./technical)
 
-**[funcamental](./fundamental)**
+**[fundamental](./fundamental)**
+
+**[スーパーストック](./スーパーストック)**
+
