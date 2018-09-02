@@ -6,3 +6,6 @@
 
 - [Ethereum Wiki](https://github.com/ethereum/wiki/wiki) をテンプレとして考える
 - Projectsとの連携も行う
+
+
+### 各種リンク
